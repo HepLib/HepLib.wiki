@@ -2,15 +2,15 @@
 
 | Object      | Example               | Description                                                  |
 | ------------ | ---------------------- | ------------------------------------------------------------ |
-| `Symbol`     | `Symbol("s")`          | a real variable `s`.                                         |
-| `Index`      | `Index("mu",Type::VD)` | a Lorentz index `mu` with dimension `D`.     |
-|              | `Index("mu",Type::CA)` | a color index `a` with dimension `NA`. |
-|              | `Index("mu",Type::CF)` | a color index `i` with dimension `NF`. |
-| `Vector`     | `Vector("p")`          | a vector/momentum `p`.                           |
+| `Symbol`     | `Symbol s("s")` or `auto s = Symbol("s")`          | a real variable `s`.                                         |
+| `Index`      | `Index mu("mu",Type::VD)` or `auto mu=Index("mu",Type::VD)` | a Lorentz index `mu` with dimension `D`.     |
+|              | `Index a("a",Type::CA)` | a color index `a` with dimension `NA`. |
+|              | `Index i("i",Type::CF)` | a color index `i` with dimension `NF`. |
+| `Vector`     | `Vector p("p")` or `auto p=Vector("p")`          | a vector/momentum `p`.                           |
 | `Pair`       | `Pair(mu,nu)`         | a Kronecker delta $\delta_{\mu\nu}$ with `Index` `mu` and `nu`. |
 |              | `Pair(p,mu)`           | a `Vector` `p` with Lorentz `Index` `mu`, $p^\mu$, `p.mu`. |
 |              | `Pair(p,q)`            | a scalar product $p\cdot q$ between `Vector`  `p` and `q`. |
-| `SUNT`       | `SUNT(a,i,j)`          | a `T`-matrix element $T^a_{ij}$ for `SU(N)` group.         |
+| `SUNT`       | `SUNT(a,i,j)` with `a`, `i` and `j` as `Index`         | a `T`-matrix element $T^a_{ij}$ for `SU(N)` group.         |
 |              | `SUNT(lst{a,b,c},i,j)` | a matrix element of a product of `T`, $(T^aT^bT^c)_{ij}$.  |
 | `SUNF`       | `SUNF(a,b,c)`          | a structure constant $f^{abc}$ of `SU(N)` group.         |
 | `SUNF4`      | `SUNF4(a,b,c,d)`       | a contract of two `SUNF`, $f^{abe} f^{ecd}$.              |
@@ -20,7 +20,7 @@
 | `DGamma` | `DGamma(mu,l)` | a Dirac $\gamma$ matrix $\gamma_\mu$ for a fermion line `l`. |
 |              | `DGamma(p,l)` | a Dirac slash $\gamma\cdot p=p^\mu\gamma_\nu$ for a fermion line `l`. |
 |              | `DGamma(1/5/6/7,l)` | a unit matrix, $\gamma_5$, $\gamma_6$, $\gamma_7$ for a fermion line `l`. |
-|`SP`  | `SP(mu.nu)` | evaluated to $\delta_{\mu\nu}$. |
+|`SP`  | `SP(mu,nu)` | evaluated to $\delta_{\mu\nu}$. |
 | | `SP(p+s*q,mu)` | evaluated to $p^\mu+sq^\mu$. |
 | | `SP(2*p+q,p+s*q)` | evaluated to $2p^2+(2s+1)p\cdot q+sq^2$. |
 |`GAS` | `GAS(mu)` | evaluated to $\gamma_\mu$. |
