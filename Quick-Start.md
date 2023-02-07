@@ -8,7 +8,7 @@ chmod a+x install.sh
 
 2. **Run** `install.sh` to install `HepLib`
 ```
-INSTALL_PATH=/path/heplib_to_be_install jn=8 ./install.sh
+INSTALL_PATH=/path/heplib_to_be_installed jn=8 ./install.sh
 ```
 
 ### **Try** a simple example
