@@ -2,7 +2,8 @@
 
 1. **Download** `install.sh`
 ```
-wget --no-check-certificate -qO install.sh 'https://heplib.github.io/install.sh' && chmod a+x install.sh
+wget --no-check-certificate -qO install.sh 'https://heplib.github.io/install.sh'
+chmod a+x install.sh
 ```
 
 2. **Run** `install.sh` to install `HepLib`
