@@ -2,7 +2,7 @@
 
 1. **Download** `install.sh`
 ```
-wget --no-check-certificate -qO install.sh 'https://heplib.github.io/install.sh'
+wget --no-check-certificate -qO install.sh 'https://heplib.github.io/download/Install.tar.gz'
 chmod a+x install.sh
 ```
 
