@@ -1,14 +1,16 @@
 ### Install `HepLib` and its related requirements
 
-1. **Download** `install.sh`
-```
-wget --no-check-certificate -qO install.sh 'https://heplib.github.io/download/Install.tar.gz'
-chmod a+x install.sh
+1. Download and extract the `all-in-one` archive
+```bash
+wget https://heplib.github.io/download/Install.tar.gz
+tar xfv Install.tar.gz
 ```
 
-2. **Run** `install.sh` to install `HepLib`
-```
-INSTALL_PATH=/path/heplib_to_be_installed jn=8 ./install.sh
+2. Install using `install.sh`
+```bash
+cd Install
+INSTALL_PATH=<Path to Install> jn=8 ./install.sh
+# INSTALL_PATH=<Path to Install> jn=8 ./install-M1.sh # Apple Silicon Chip
 ```
 
 ### **Try** a simple example
